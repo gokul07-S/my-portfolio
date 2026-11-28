@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gokul S | Java Full Stack Developer Portfolio</title>
+<meta name="description" content="Portfolio of Gokul S, 2nd-year CSE student and aspiring Java Full Stack Developer seeking software development internships.">
+<meta name="theme-color" content="#03040a">
+<meta property="og:title" content="Gokul S | Java Full Stack Developer">
+<meta property="og:description" content="Interactive developer portfolio: projects, skills, and coding journey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+<a class="skip" href="#home">Skip to content</a>
+
+<div id="preloader" aria-label="Loading">
+  <canvas id="pcanvas"></canvas>
+  <div class="pcenter">
+    <div class="ring"><i></i><i></i><i></i><b class="logo">GS</b></div>
+    <div class="pcount"><span id="pnum">0</span>%</div>
+    <p class="pmsg">INITIALIZING DEVELOPER ENVIRONMENT...</p>
+  </div>
+  <div class="portal"></div>
+</div>
+
+<div id="cursor" aria-hidden="true"></div><div id="cursor-dot" aria-hidden="true"></div>
+<div id="spot" aria-hidden="true"></div>
+<div class="progress"><span id="bar"></span></div>
+<div class="grid-bg" aria-hidden="true"></div>
+
+<header id="nav">
+  <a href="#home" class="brand">&lt;GS<span>/&gt;</span></a>
+  <button id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="menu">
+    <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#dashboard">Stats</a>
+    <a href="#contact" class="cta mag">Let's Talk</a>
+  </nav>
+  <button id="sound" aria-label="Toggle sound" title="Ambient sound">🔇</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="float f1"></div><div class="float f2"></div>
+  <div class="cube" aria-hidden="true"><div>&lt;/&gt;</div><div>{ }</div><div>Java</div><div>API</div><div>SQL</div><div>JS</div></div>
+  <div class="hero-in">
+    <p class="eyebrow reveal">// HELLO WORLD, I'M</p>
+    <h1 class="glitch reveal" data-text="GOKUL S">GOKUL S</h1>
+    <h2 class="reveal"><span class="grad">I build </span><span id="type" class="grad"></span><span class="caret">|</span></h2>
+    <p class="lead reveal"><Strong>I'm a passionate Computer Science student aspiring to become a Java Developer</Strong>, building innovative solutions, exploring technologies, and solving real-world problems through code while continuously growing as an engineer.</p>
+    <div class="btns reveal">
+      <a href="#projects" class="btn mag">View My Work →</a>
+      <a href="#contact" class="btn ghost mag">Get In Touch</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll" aria-label="Scroll down"><i></i></a>
+</section>
+
+<section id="about" class="sec">
+  <h2 class="title reveal"><small>01 // ABOUT</small>Who I <span class="grad">Am</span></h2>
+  <div class="about-grid">
+    <div class="card profile tilt reveal">
+      <div class="avatar"><span>GS</span><i></i></div>
+      <h3>Gokul S</h3><p class="mono">Java Full Stack Developer</p>
+      <p>📍 Namakkal, Tamil Nadu</p>
+      <div class="chips"><span>Java Developer</span><span>Innovator</span><span>Problem Solver</span><span>Learner</span><span>Builder</span><span>Architect</span></div>
+    </div>
+    <div class="about-txt">
+      <p class="reveal">I'm a B.E. Computer Science and Engineering student at K S Rangasamy College of Technology, passionate about Java programming, software development, and problem-solving. I enjoy exploring new technologies, learning by building, and improving my technical skills. I believe in continuous growth, creative thinking, and turning challenges into opportunities.</p>
+      <p class="reveal">I enjoy building real-world applications, solving problems, and turning ideas into useful solutions while learning new technologies.</p>
+      <div class="stats">
+        <div class="card reveal"><b data-count="8.73" data-dec="2">0</b><span>CGPA</span></div>
+        <div class="card reveal"><b data-count="4">0</b><span>Projects</span></div>
+        <div class="card reveal"><b data-count="5">0</b><span>Certifications</span></div>
+        <div class="card reveal"><b data-count="2029">0</b><span>Graduating</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="sec">
+  <h2 class="title reveal"><small>02 // SKILLS</small>Tech <span class="grad">Arsenal</span></h2>
+  <div class="filters reveal" data-target="#skill-grid">
+    <button class="on" data-f="all">All</button><button data-f="lang">Languages</button><button data-f="web">Web</button><button data-f="core">Core CS</button>
+  </div>
+  <div class="grid" id="skill-grid">
+    <article class="card skill tilt" data-cat="lang"><div class="pie" style="--p:85"><b data-count="90">0</b>%</div><h3>☕ Java</h3><div class="sbar"><i style="--w:85%"></i></div></article>
+    <article class="card skill tilt" data-cat="lang"><div class="pie" style="--p:75"><b data-count="85">0</b>%</div><h3>⚙️ C</h3><div class="sbar"><i style="--w:75%"></i></div></article>
+    <article class="card skill tilt" data-cat="lang"><div class="pie" style="--p:70"><b data-count="75">0</b>%</div><h3>🐍 Python</h3><div class="sbar"><i style="--w:70%"></i></div></article>
+    <article class="card skill tilt" data-cat="web"><div class="pie" style="--p:85"><b data-count="85">0</b>%</div><h3>🌐 HTML</h3><div class="sbar"><i style="--w:85%"></i></div></article>
+    <article class="card skill tilt" data-cat="web"><div class="pie" style="--p:80"><b data-count="85">0</b>%</div><h3>🎨 CSS</h3><div class="sbar"><i style="--w:80%"></i></div></article>
+    <article class="card skill tilt" data-cat="web"><div class="pie" style="--p:60"><b data-count="25">0</b>%</div><h3>⚛️ React</h3><div class="sbar"><i style="--w:60%"></i></div></article>
+    <article class="card skill tilt" data-cat="core"><div class="pie" style="--p:80"><b data-count="85">0</b>%</div><h3>🧠 DSA</h3><div class="sbar"><i style="--w:80%"></i></div></article>
+    <article class="card skill tilt" data-cat="core"><div class="pie" style="--p:65"><b data-count="55">0</b>%</div><h3>🗄️ MySQL</h3><div class="sbar"><i style="--w:65%"></i></div></article>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <h2 class="title reveal"><small>03 // PROJECTS</small>Featured <span class="grad">Work</span></h2>
+  <div class="filters reveal" data-target="#proj-grid">
+    <button class="on" data-f="all">All</button><button data-f="ai">AI</button><button data-f="full">Full Stack</button><button data-f="sec">Security</button>
+  </div>
+  <div class="grid pgrid" id="proj-grid">
+    <article class="card proj tilt" data-cat="ai full"><span class="status live">● In Progress</span>
+      <h3>SCLIS</h3><p>Smart Campus Lab Intelligence System: AI-powered computer lab management with real-time monitoring.</p>
+      <div class="chips"><span>React</span><span>TypeScript</span><span>Spring Boot</span><span>MySQL</span><span>WebSocket</span></div>
+      <div class="over"><a href="#" class="btn sm">GitHub</a><a href="#" class="btn sm ghost">Live Demo</a></div></article>
+    <article class="card proj tilt" data-cat="sec full"><span class="status done">● Completed</span>
+      <h3>Portfolio</h3><p>An advanced, interactive portfolio featuring dynamic animations, modern visuals, and a seamless user experience. Showcasing my profile, achievements, and projects.</p>
+      <div class="chips"><span><Html>Html</Html></span><span>CSS 3</span><span> Vanilla JS</span></div>
+      <div class="over"><a href="#" class="btn sm">GitHub</a><a href="#" class="btn sm ghost">Live Demo</a></div></article>
+    <article class="card proj tilt" data-cat="ai full"><span class="status live">● In Progress</Progress></span>
+      <h3>SendIt, GetIt</h3><p>AI-powered printing system that automates document orders through WhatsApp, manages payments, and delivers printouts effortlessly.</p>
+      <div class="chips"><span>React</span><span>Java</span><span>Python</span><span>n8n</span><span>WhatsApp Business Cloud API</span></div>
+      <div class="over"><a href="#" class="btn sm">GitHub</a><a href="#" class="btn sm ghost">Live Demo</a></div></article>
+    <article class="card proj tilt" data-cat="ai"><span class="status done">● Team Project</span>
+      <h3>CivicFix AI</h3><p>AI civic complaint portal automating routing of citizen issues to the right department.</p>
+      <div class="chips"><span>HTML</span><span>CSS</span><span>n8n</span></div>
+      <div class="over"><a href="#" class="btn sm">GitHub</a><a href="#" class="btn sm ghost">Live Demo</a></div></article>
+  </div>
+</section>
+
+<section id="journey" class="sec">
+  <h2 class="title reveal"><small>04 // JOURNEY</small>My <span class="grad">Timeline</span></h2>
+  <div class="timeline">
+    <div class="tl reveal"><span class="dot"></span><div class="card"><small>2011- - ->2018</small><h3>The Little Beginnings</h3><p>LKG – 5th Standard <br>Prince Nursery and Primary School <br> Learning <br> Playing <br> Making memories</p></div></div>
+    <div class="tl reveal"><span class="dot"></span><div class="card"><small>2018- - ->2023</small><h3>The Growing Years</h3><p>6th – 10th Standard <br>Government Boys Higher Secondary School<br> on academics and achieving good marks.</p></div></div>
+    <div class="tl reveal"><span class="dot"></span><div class="card"><small>2023- - ->2025</small><h3>The Defining Years</h3><p>11th – 12th Standard<br>``Government Boys Higher Secondary School<br>Group: Maths – Biology<br>Building knowledge and discovering new interests.</p></div></div>
+    <div class="tl reveal"><span class="dot"></span><div class="card"><small>2025- - ->2029</small><h3>The Beginning of My Future</h3><h4>Started  B.E. CSE</h4><p>Joined K S Rangasamy College of Technology and exploring programming, learning Java, and developing my technical skills.</p></div></div>
+  </div><div class="tl reveal"><span class="dot"></span><div class="card"><h3>The Next Chapter</h3><h4>Soon....</h4><p>Java Full Stack Developer</p></div></div>
+</section>
+
+<section id="dashboard" class="sec">
+  <h2 class="title reveal"><small>05 // DASHBOARD</small>Coding <span class="grad">Stats</span></h2>
+  <div class="dash">
+    <div class="card wide reveal"><h3>Contribution Activity</h3><div id="contrib" aria-label="Contribution grid"></div>
+      <div class="legend">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div></div>
+    <div class="card reveal"><h3>GUVI Portal</h3>
+      <div class="donut" style="--a:20.8%;--b:4.47%;--c:74.73%"></div>
+      <ul class="lg"><li><i style="background:#00f0ff"></i>Java 20.8%</li><li><i style="background:#8b5cf6"></i>C 4.47%</li><li><i style="background:#ff3d9a"></i>UnSolved 74.73%</li></ul></div>
+    <div class="card reveal"><h3>Counters</h3>
+      <div class="mini"><b data-count="30">0</b>+<span>DSA Problems</span></div>
+      <div class="mini"><b data-count="2">0</b><span>Projects Built</span></div>
+      <div class="mini"><b data-count="2">0</b>+<span>Commits</span></div></div>
+    <div class="card badge reveal">🏆<h3>Problem Solver</h3><p>Consistent DSA practice</p></div>
+    <div class="card badge reveal">🚀<h3>Builder</h3><p>3 projects shipped</p></div>
+    <div class="card badge reveal">🎓<h3>Certified</h3><p>5 certifications</p></div>
+  </div>
+</section>
+
+<section id="contact" class="sec">
+  <h2 class="title reveal"><small>06 // CONTACT</small>Let's <span class="grad">Connect</span></h2>
+  <div class="contact-grid">
+    <div class="reveal"><p class="lead">Open to internships , project collaborations and knowledge sharing. Drop a message and I'll reply soon.</p>
+      <div class="socials">
+        <a href="mailto:gokul.s07ss@gmail.com" class="mag" aria-label="Email">✉️ gokul.s07ss@gmail.com</a>
+        <a href="https://www.guvi.in/250373771042102561564" target="_blank" rel="noopener" class="mag">🎓 GUVI Profile</a>
+        <a href="https://github.com/gokul07-S" class="mag">💻 GitHub</a>
+        <a href="https://www.linkedin.com/in/gokul-s-12364737b" class="mag">🔗 LinkedIn</a>
+        <a href="https://www.linkedin.com/in/gokul-s-12364737b" class="mag">👨‍💻 LeetCode</a>
+      </div></div>
+    <form id="form" class="card reveal" novalidate onsubmit="return false;">
+      <div class="field"><input id="n" required placeholder=" "><label for="n">Name</label><em></em></div>
+      <div class="field"><input id="e" type="email" required placeholder=" "><label for="e">Email</label><em></em></div>
+      <div class="field"><textarea id="m" rows="4" required minlength="10" placeholder=" "></textarea><label for="m">Message</label><em></em></div>
+      <button class="btn mag" type="submit">Send Message ➤</button>
+      <div class="ok" id="ok"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M14 27l8 8 16-16"/></svg><p>Message ready! Your mail app is opening.</p></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer>© 2026 Gokul S · Crafted with HTML, CSS &amp; Vanilla JS</footer>
+<button id="top" aria-label="Back to top">↑</button>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
